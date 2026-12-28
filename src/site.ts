@@ -1,0 +1,40 @@
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+export type Post = CollectionEntry<'posts'>;
+
+export const site = {
+  title: 'archive @rootwarp',
+  author: 'rootwarp',
+  role: 'Software engineer',
+  worksOn: 'Go, backend, Kubernetes, validators',
+  description:
+    'Technical archive of rootwarp, a software engineer working on Go, backend, Kubernetes and validators.',
+  since: 2024,
+  github: 'https://github.com/rootwarp/',
+  x: 'https://x.com/rootwarp/',
+};
+
+/** Published posts, newest first. Drafts show only while previewing. */
+export async function getPosts(): Promise<Post[]> {
+  const posts = await getCollection('posts', ({ data }) => import.meta.env.DEV || !data.draft);
+  return posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+}
+
+/** Topics with their posts, the most used first. */
+export function groupByTag(posts: Post[]): [string, Post[]][] {
+  const tags = new Map<string, Post[]>();
+  for (const post of posts) {
+    for (const tag of post.data.tags) tags.set(tag, [...(tags.get(tag) ?? []), post]);
+  }
+  return [...tags].sort(([a, x], [b, y]) => y.length - x.length || a.localeCompare(b));
+}
+
+export const postUrl = (post: Post) => `/posts/${post.id}/`;
+export const tagUrl = (tag: string) => `/tags/${tag}/`;
+
+/** The calendar day in Seoul, where the posts are written: 2026-10-18. */
+export const day = (date: Date) => date.toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' });
+
+/** Whole minutes at 220 words a minute, code included. */
+export const minutes = (post: Post) =>
+  Math.max(1, Math.round((post.body ?? '').split(/\s+/).length / 220));

@@ -1,0 +1,275 @@
+:root {
+  color-scheme: light dark;
+  --ground: light-dark(#e8e8e6, #141413);
+  --ink: light-dark(#111, #deded9);
+  --muted: light-dark(#4a4a48, #a3a39e);
+  --track: light-dark(#c9c9c6, #3a3a38);
+  --font: 'Geist Mono Variable', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+/* One typeface at one size: weight, numbering and space carry the structure. */
+body {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 40px max(20px, 5vw) 72px;
+  background: var(--ground);
+  color: var(--ink);
+  font: 16px/1.65 var(--font);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+h1,
+h2,
+h3,
+h4 {
+  margin: 0 0 20px;
+  font-size: 1em;
+  line-height: inherit;
+}
+h3,
+h4 {
+  margin-top: 36px;
+}
+h2 + h3 {
+  margin-top: 0;
+}
+p,
+ul,
+ol,
+blockquote,
+pre,
+figure {
+  margin: 0 0 24px;
+}
+code,
+pre {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+a:hover {
+  background: var(--ink);
+  color: var(--ground);
+}
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+.unseen,
+.sr-only,
+.skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.muted {
+  color: var(--muted);
+}
+
+/* Header and footer */
+header.site {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 32px;
+  margin-bottom: 44px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid;
+}
+header.site nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+}
+header.site a {
+  padding: 10px 0;
+}
+header.site .name {
+  font-weight: 700;
+  text-decoration: none;
+}
+footer.site {
+  margin-top: 72px;
+  padding-top: 20px;
+  border-top: 2px solid;
+}
+
+/* Facts at the top of a page, like the preamble of an RFC */
+.facts {
+  margin: 0;
+}
+.facts div {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+}
+.facts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.neighbours {
+  margin-top: 56px;
+}
+
+/* A section's number hangs in the margin; on a phone it sits before the text */
+.numbered {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 72ch);
+  padding-top: 44px;
+}
+.number {
+  font-weight: 700;
+}
+.body > :last-child {
+  margin-bottom: 0;
+}
+
+.posts,
+.topics,
+.contents {
+  padding: 0;
+  list-style: none;
+}
+.posts li + li {
+  margin-top: 30px;
+}
+.posts a {
+  font-weight: 700;
+}
+.posts p {
+  margin: 6px 0 0;
+}
+.posts .muted {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+}
+.contents li {
+  display: grid;
+  grid-template-columns: 3ch 1fr;
+}
+.contents a {
+  justify-self: start;
+}
+
+/* Article text */
+article .body {
+  overflow-wrap: break-word;
+}
+article ul,
+article section ol {
+  padding-left: 4ch;
+}
+article li::marker {
+  color: var(--muted);
+}
+blockquote {
+  padding-left: 4ch;
+}
+sup {
+  line-height: 0;
+}
+sup a {
+  padding: 0 2px;
+}
+/* The posts put a link to the source right under each code block. */
+pre + ul {
+  margin-top: -12px;
+}
+:not(pre) > code {
+  padding: 1px 4px;
+  background: var(--track);
+}
+a > code {
+  color: var(--ink);
+}
+pre {
+  overflow-x: auto;
+  padding: 20px 0;
+  border: solid;
+  border-width: 1px 0;
+  tab-size: 4;
+}
+.formula {
+  padding: 4px 0 4px 4ch;
+  overflow-x: auto;
+}
+.formula math {
+  width: max-content;
+  margin: 0;
+}
+math {
+  font-size: 1.15em;
+}
+
+/* Figures */
+figure {
+  margin: 32px 0;
+}
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: grayscale(1);
+}
+figure > a {
+  display: block;
+}
+figcaption {
+  margin-top: 16px;
+  color: var(--muted);
+}
+.drawing {
+  padding: 24px 0;
+  border: solid;
+  border-width: 1px 0;
+}
+.drawing p {
+  margin: 0;
+}
+
+.astro-code span {
+  font-weight: var(--shiki-light-font-weight, inherit);
+}
+@media (prefers-color-scheme: dark) {
+  .astro-code,
+  .astro-code span {
+    color: var(--shiki-dark) !important;
+    font-weight: var(--shiki-dark-font-weight) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .numbered {
+    display: block;
+    position: relative;
+  }
+  .number {
+    position: absolute;
+  }
+  .number:not(:empty) + .body > h2 {
+    padding-left: 3ch;
+  }
+  .formula {
+    padding-left: 0;
+  }
+  .facts div {
+    grid-template-columns: 104px 1fr;
+  }
+}

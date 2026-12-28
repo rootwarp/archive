@@ -1,0 +1,23 @@
+---
+import { day, postUrl, type Post } from '../site';
+
+interface Props {
+  posts: Post[];
+}
+const { posts } = Astro.props;
+---
+
+<ol class="posts">
+  {
+    posts.map((post) => (
+      <li>
+        <a href={postUrl(post)}>{post.data.title}</a>
+        <p>{post.data.description}</p>
+        <p class="muted">
+          <time datetime={day(post.data.date)}>{day(post.data.date)}</time>
+          <span>{post.data.tags.join(', ')}</span>
+        </p>
+      </li>
+    ))
+  }
+</ol>

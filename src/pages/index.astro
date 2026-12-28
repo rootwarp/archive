@@ -1,0 +1,28 @@
+---
+import Page from '../layouts/Page.astro';
+import PostList from '../components/PostList.astro';
+import Section from '../components/Section.astro';
+import { day, getPosts, groupByTag, site, tagUrl } from '../site';
+
+const posts = await getPosts();
+---
+
+<Page>
+  <h1 class="unseen">{site.title}</h1>
+  <dl class="facts">
+    <div><dt>Author</dt><dd>{site.author}</dd></div>
+    <div><dt>Role</dt><dd>{site.role}</dd></div>
+    <div><dt>Works on</dt><dd>{site.worksOn}</dd></div>
+    <div><dt>Status</dt><dd>{posts.length} posts, last updated {day(posts[0].data.date)}</dd></div>
+  </dl>
+  <Section number={1} title="Posts" id="posts">
+    <PostList posts={posts} />
+  </Section>
+  <Section number={2} title="Topics" id="topics">
+    <ul class="topics">
+      {groupByTag(posts).map(([tag, tagged]) => (
+        <li><a href={tagUrl(tag)}>{tag} ({tagged.length})</a></li>
+      ))}
+    </ul>
+  </Section>
+</Page>
