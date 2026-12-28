@@ -33,4 +33,4 @@ draft = true
 - **Sections** (`##`) are numbered by the design, and listed under Contents.
 - **Formulas** go between `$…$` in a sentence, or `$$…$$` on their own.
 - **Pictures** go in `public/img/`. Write `![what it shows](/img/name.png "caption")`.
-- **Drawings** that use the page's font and colours go in `src/figures/name.html`. Write `![what it shows](figure:name "caption")`.
+- **Drawings** that use the page's font and colours go in `src/figures/name.html`. Write `![what it shows](figure:name "caption")`. Restart the preview to see a changed drawing.
