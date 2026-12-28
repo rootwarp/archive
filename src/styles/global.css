@@ -3,6 +3,8 @@
   --ground: light-dark(#e8e8e6, #141413);
   --ink: light-dark(#111, #deded9);
   --muted: light-dark(#4a4a48, #a3a39e);
+  /* The one colour: numbers, link underlines and what matters in a drawing. */
+  --red: light-dark(#c4161c, #ff6b5e);
   --track: light-dark(#c9c9c6, #3a3a38);
   --font: 'Geist Mono Variable', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 }
@@ -53,15 +55,16 @@ pre {
 
 a {
   color: inherit;
+  text-decoration-color: var(--red);
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
 a:hover {
-  background: var(--ink);
+  background: var(--red);
   color: var(--ground);
 }
 :focus-visible {
-  outline: 3px solid var(--ink);
+  outline: 3px solid var(--red);
   outline-offset: 3px;
 }
 .unseen,
@@ -129,6 +132,7 @@ footer.site {
   padding-top: 44px;
 }
 .number {
+  color: var(--red);
   font-weight: 700;
 }
 .body > :last-child {
@@ -163,6 +167,9 @@ footer.site {
 .contents li {
   display: grid;
   grid-template-columns: 3ch 1fr;
+}
+.contents span {
+  color: var(--red);
 }
 .contents a {
   justify-self: start;
