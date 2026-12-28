@@ -11,6 +11,13 @@ interface Props {
 const { title, description = site.description, article = false } = Astro.props;
 const fullTitle = title ? `${title} · ${site.title}` : site.title;
 const url = new URL(Astro.url.pathname, Astro.site);
+const menu = [
+  ['index', '/'],
+  ['about', '/about/'],
+  ['github', site.github],
+  ['x', site.x],
+  ['rss', '/index.xml'],
+];
 ---
 
 <!doctype html>
@@ -18,7 +25,6 @@ const url = new URL(Astro.url.pathname, Astro.site);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <meta name="color-scheme" content="light dark" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <meta name="author" content={site.author} />
@@ -31,20 +37,60 @@ const url = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
     <meta name="twitter:card" content="summary" />
+    <script is:inline>
+      // Runs before the page is drawn, so a dark reader never sees a light flash.
+      // Storage throws when the browser blocks it: the choice then lasts for one page.
+      function showTheme() {
+        let theme;
+        try {
+          theme = localStorage.getItem('theme');
+        } catch {}
+        document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+      }
+      showTheme();
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site">
       <a class="name" href="/">{site.title}</a>
       <nav aria-label="Site">
-        <a href="/">index</a>
-        <a href="/about/">about</a>
-        <a href={site.github}>github</a>
-        <a href={site.x}>x</a>
-        <a href="/index.xml">rss</a>
+        {menu.map(([label, href]) => (
+          <a href={href} aria-current={href === Astro.url.pathname ? 'page' : undefined}>{label}</a>
+        ))}
       </nav>
+      <div class="theme" role="group" aria-label="Theme">
+        <button type="button" value="light">light</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" value="dark">dark</button>
+      </div>
     </header>
     <main id="main"><slot /></main>
     <footer class="site">{site.since}–{new Date().getFullYear()} {site.author}</footer>
+    <script is:inline>
+      const themeButtons = document.querySelectorAll('.theme button');
+      function markTheme() {
+        for (const button of themeButtons) {
+          button.setAttribute('aria-pressed', button.value === document.documentElement.dataset.theme);
+        }
+      }
+      for (const button of themeButtons) {
+        button.addEventListener('click', () => {
+          document.documentElement.dataset.theme = button.value;
+          markTheme();
+          try {
+            localStorage.setItem('theme', button.value);
+          } catch {}
+        });
+      }
+      // Follow a choice made in another tab, or on a page the reader comes back from.
+      function syncTheme() {
+        showTheme();
+        markTheme();
+      }
+      addEventListener('storage', syncTheme);
+      addEventListener('pageshow', (event) => event.persisted && syncTheme());
+      markTheme();
+    </script>
   </body>
 </html>
