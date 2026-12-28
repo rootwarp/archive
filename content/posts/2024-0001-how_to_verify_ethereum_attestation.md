@@ -2,7 +2,7 @@
 draft = false
 date = 2024-03-05T23:46:11+09:00
 title = "How to verify Ethereum attestation data"
-description = "description"
+description = "Rebuilding the signing data for one slot and checking its aggregated BLS signature in Go."
 slug = ""
 authors = ["rootwarp"]
 tags = ["crypto", "ethereum"]

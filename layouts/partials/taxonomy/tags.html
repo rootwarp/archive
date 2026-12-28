@@ -1,0 +1,7 @@
+{{- with . }}
+<div class="tags">
+  {{- range . }}
+  <a href="{{ .RelPermalink }}">{{ .LinkTitle | lower }}</a>
+  {{- end }}
+</div>
+{{- end }}

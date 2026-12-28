@@ -12,11 +12,12 @@ defaultcontentlanguage = "en"
 disqusShortname = "rootwarp"
 
 [markup.highlight]
-style = "github-dark"
+# Colours for the classes are in assets/css/custom.css
+noClasses = false
 
 [params]
   author = "rootwarp"
-  info = "Software Engineer, Gopher, Backend, Kubernetes and Validator"
+  info = "Software engineer, gopher, backend, Kubernetes and validator"
   description = "Personal archive of rootwarp, a software engineer working with Go, backend, Kubernetes and validators."
   keywords = "developer,blockchain"
   #avatarurl = "images/avatar.jpg"
@@ -31,6 +32,8 @@ style = "github-dark"
 
   colorScheme = "dark"
   hidecolorschemetoggle = true
+  # The theme script only switches colour schemes, and the site is always dark
+  disableDefaultJsScripts = true
 
   math = true
 

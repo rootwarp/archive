@@ -1,0 +1,33 @@
+{{ define "title" }}{{ .Title }} · {{ .Site.Title }}{{ end }}
+{{ define "content" }}
+<article class="container">
+  <header class="page-header">
+    <div class="meta">
+      <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date | time.Format "Jan 2, 2006" }}</time>
+      {{ partial "taxonomy/tags.html" (.GetTerms "tags") }}
+    </div>
+    <h1>{{ .Title }}</h1>
+  </header>
+
+  <div class="prose">
+    {{ .Content }}
+  </div>
+
+  <footer class="post-footer">
+    {{ partial "posts/series.html" . }}
+    {{- if or .PrevInSection .NextInSection }}
+    <nav class="post-nav" aria-label="More posts">
+      {{- with .NextInSection }}
+      <a href="{{ .RelPermalink }}" rel="next"><span>Next post</span>{{ .Title }}</a>
+      {{- end }}
+      {{- with .PrevInSection }}
+      <a href="{{ .RelPermalink }}" rel="prev"><span>Previous post</span>{{ .Title }}</a>
+      {{- end }}
+    </nav>
+    {{- end }}
+    {{ partial "posts/disqus.html" . }}
+  </footer>
+
+  {{ partial "posts/math.html" . }}
+</article>
+{{ end }}

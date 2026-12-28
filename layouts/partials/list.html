@@ -1,0 +1,15 @@
+<div class="container">
+  <header class="page-header">
+    {{- if eq .Kind "term" }}
+    <p class="meta">{{ i18n .Data.Plural 1 | default .Data.Singular | lower }}</p>
+    {{- end }}
+    <h1>{{ .Title }}</h1>
+  </header>
+  {{ .Content }}
+  <ul class="post-list">
+    {{- range .Paginator.Pages }}
+    {{ .Render "li" }}
+    {{- end }}
+  </ul>
+  {{ partial "pagination.html" . }}
+</div>

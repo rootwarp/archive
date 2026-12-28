@@ -1,0 +1,22 @@
+<div class="container">
+  <section class="intro">
+    <h1>{{ .Site.Params.info }}</h1>
+    {{ partialCached "home/committee.html" . }}
+  </section>
+
+  {{- $limit := .Site.Params.recentPosts | default 5 }}
+  {{- $posts := where .Site.RegularPages "Section" "posts" }}
+  {{- with $posts.ByDate.Reverse }}
+  <section class="recent">
+    <h2>Posts</h2>
+    <ul class="post-list">
+      {{- range first $limit . }}
+      {{ .Render "li" }}
+      {{- end }}
+    </ul>
+    {{- if gt (len .) $limit }}
+    <p class="all-posts"><a href="{{ "posts/" | relLangURL }}">All posts →</a></p>
+    {{- end }}
+  </section>
+  {{- end }}
+</div>

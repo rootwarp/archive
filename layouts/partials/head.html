@@ -1,0 +1,19 @@
+{{/* Replaces the theme's head: the site is styled by assets/css/custom.css alone,
+     so the theme's stylesheets and icon fonts are not loaded. */}}
+{{ partial "head/meta-tags.html" . }}
+
+<link rel="canonical" href="{{ .Params.canonicalUrl | default .Permalink }}">
+<link rel="preload" href="{{ "fonts/hack-regular.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "fonts/hack-bold.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+
+{{ partialCached "head/custom-styles.html" . }}
+
+<link rel="icon" type="image/svg+xml" href="{{ .Site.Params.faviconSVG | relURL }}" sizes="any">
+<link rel="icon" type="image/png" href="{{ .Site.Params.favicon_32 | relURL }}" sizes="32x32">
+<link rel="icon" type="image/png" href="{{ .Site.Params.favicon_16 | relURL }}" sizes="16x16">
+
+{{ partial "head/alternative-output-formats.html" . }}
+
+{{ if .IsHome }}{{ partial "head/hugo-generator.html" . }}{{ end }}
+
+{{ partial "head/extensions.html" . }}

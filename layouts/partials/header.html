@@ -1,0 +1,17 @@
+<header class="site-header">
+  <div class="container">
+    <a class="site-title" href="{{ "/" | relLangURL }}">
+      <svg viewBox="26 34 72 52" width="33" height="24" aria-hidden="true"><path d="M30 80 54 40M62 48H86M66 62H94M62 76H82"/></svg>
+      {{ .Site.Title }}
+    </a>
+    <nav aria-label="Main">
+      {{- $page := . }}
+      {{- range .Site.Menus.main }}
+      <a href="{{ .URL | relLangURL }}"{{ if hasPrefix $page.RelPermalink (.URL | relLangURL) }} aria-current="{{ if eq $page.RelPermalink (.URL | relLangURL) }}page{{ else }}true{{ end }}"{{ end }}>{{ .Name | lower }}</a>
+      {{- end }}
+      {{- range sort .Site.Params.social "weight" }}
+      <a href="{{ .url }}" rel="me noopener">{{ .name | lower }}</a>
+      {{- end }}
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,11 @@
+<div class="container">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+  </header>
+  {{ .Content }}
+  <ul class="term-list">
+    {{- range .Data.Terms.Alphabetical }}
+    <li><a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a> <span>{{ .Count }}</span></li>
+    {{- end }}
+  </ul>
+</div>

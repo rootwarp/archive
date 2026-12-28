@@ -2,7 +2,7 @@
 draft = false
 date = 2024-08-16T13:46:11+09:00
 title = "Lagrange Interpolation and Shamir's Secret Sharing"
-description = "description"
+description = "Splitting a secret into five shares so that any three recover it, with an implementation in Go."
 slug = ""
 authors = ["rootwarp"]
 tags = ["crypto"]
