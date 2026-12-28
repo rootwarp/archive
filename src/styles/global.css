@@ -3,7 +3,7 @@
   --ground: light-dark(#e8e8e6, #141413);
   --ink: light-dark(#111, #deded9);
   --muted: light-dark(#4a4a48, #a3a39e);
-  /* The one colour: numbers, link underlines and what matters in a drawing. */
+  /* The one colour: numbers and link underlines. Drawings stay in ink. */
   --red: light-dark(#c4161c, #ff6b5e);
   --track: light-dark(#c9c9c6, #3a3a38);
   --font: 'Geist Mono Variable', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
