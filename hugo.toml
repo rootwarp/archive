@@ -17,7 +17,7 @@ style = "github-dark"
 [params]
   author = "rootwarp"
   info = "Software Engineer, Gopher, Backend, Kubernetes and Validator"
-  description = "John Doe's personal website"
+  description = "Personal archive of rootwarp, a software engineer working with Go, backend, Kubernetes and validators."
   keywords = "developer,blockchain"
   #avatarurl = "images/avatar.jpg"
 
@@ -34,7 +34,10 @@ style = "github-dark"
 
   math = true
 
-  # customCSS = ["css/custom.css"]
+  # Number of posts listed on the home page
+  recentPosts = 5
+
+  customCSS = ["css/custom.css"]
   # customSCSS = ["scss/custom.scss"]
   # customJS = ["js/custom.js"]
 

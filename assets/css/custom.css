@@ -1,0 +1,24 @@
+/* Home page: stack the recent posts below the intro. */
+.centered:has(> .recent-posts) {
+  flex-direction: column;
+}
+
+.recent-posts {
+  width: 100%;
+  max-width: 76rem;
+  margin-top: 4rem;
+}
+
+.recent-posts h2 {
+  margin: 0;
+  font-size: 2.4rem;
+  text-align: center;
+}
+
+.recent-posts ul {
+  margin: 2rem 0;
+}
+
+.recent-posts .all-posts {
+  text-align: center;
+}
