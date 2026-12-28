@@ -1,7 +1,9 @@
 <div class="container">
   <section class="intro">
     <h1>{{ .Site.Params.info }}</h1>
-    {{ partialCached "home/committee.html" . }}
+    {{- with .Site.Params.tagline }}
+    <p>{{ . }}</p>
+    {{- end }}
   </section>
 
   {{- $limit := .Site.Params.recentPosts | default 5 }}
@@ -15,7 +17,7 @@
       {{- end }}
     </ul>
     {{- if gt (len .) $limit }}
-    <p class="all-posts"><a href="{{ "posts/" | relLangURL }}">All posts →</a></p>
+    <p class="all-posts"><a href="{{ "posts/" | relLangURL }}">All posts</a></p>
     {{- end }}
   </section>
   {{- end }}

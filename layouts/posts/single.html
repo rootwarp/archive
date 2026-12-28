@@ -2,12 +2,12 @@
 {{ define "content" }}
 <article class="container">
   <header class="page-header">
+    <h1>{{ .Title }}</h1>
     <div class="meta">
       <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date | time.Format "Jan 2, 2006" }}</time>
       <span>{{ .ReadingTime }} min read</span>
       {{ partial "taxonomy/tags.html" (.GetTerms "tags") }}
     </div>
-    <h1>{{ .Title }}</h1>
   </header>
 
   <div class="post-body">

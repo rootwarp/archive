@@ -17,7 +17,8 @@ noClasses = false
 
 [params]
   author = "rootwarp"
-  info = "Software engineer, gopher, backend, Kubernetes and validator"
+  info = "Software engineer"
+  tagline = "Go, backend, Kubernetes and validators."
   description = "Personal archive of rootwarp, a software engineer working with Go, backend, Kubernetes and validators."
   keywords = "developer,blockchain"
   #avatarurl = "images/avatar.jpg"
@@ -30,9 +31,9 @@ noClasses = false
 
   enableTwemoji = true
 
-  colorScheme = "dark"
+  colorScheme = "auto"
   hidecolorschemetoggle = true
-  # The theme script only switches colour schemes, and the site is always dark
+  # The theme script only switches colour schemes, and the stylesheet follows the system setting
   disableDefaultJsScripts = true
 
   math = true
