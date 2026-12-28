@@ -1,0 +1,21 @@
+---
+import Page from '../layouts/Page.astro';
+import { site } from '../site';
+---
+
+<Page title="About" description={`About ${site.author} and this archive.`}>
+  <h1>About</h1>
+  <dl class="facts">
+    <div><dt>Author</dt><dd>{site.author}</dd></div>
+    <div><dt>Role</dt><dd>{site.role}</dd></div>
+    <div><dt>Works on</dt><dd>{site.worksOn}</dd></div>
+    <div><dt>GitHub</dt><dd><a href={site.github}>github.com/rootwarp</a></dd></div>
+    <div><dt>X</dt><dd><a href={site.x}>x.com/rootwarp</a></dd></div>
+  </dl>
+  <section class="numbered">
+    <div class="number"></div>
+    <div class="body">
+      <p>This site archives what I learn, as technical articles. New posts are in the <a href="/index.xml">RSS feed</a>.</p>
+    </div>
+  </section>
+</Page>

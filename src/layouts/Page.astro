@@ -1,0 +1,50 @@
+---
+import '@fontsource-variable/geist-mono/wght.css';
+import '../styles/global.css';
+import { site } from '../site';
+
+interface Props {
+  title?: string;
+  description?: string;
+  article?: boolean;
+}
+const { title, description = site.description, article = false } = Astro.props;
+const fullTitle = title ? `${title} · ${site.title}` : site.title;
+const url = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content={site.author} />
+    <link rel="canonical" href={url} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title={site.title} href="/index.xml" />
+    <meta property="og:type" content={article ? 'article' : 'website'} />
+    <meta property="og:site_name" content={site.title} />
+    <meta property="og:title" content={title ?? site.title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta name="twitter:card" content="summary" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site">
+      <a class="name" href="/">{site.title}</a>
+      <nav aria-label="Site">
+        <a href="/">index</a>
+        <a href="/about/">about</a>
+        <a href={site.github}>github</a>
+        <a href={site.x}>x</a>
+        <a href="/index.xml">rss</a>
+      </nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site">{site.since}–{new Date().getFullYear()} {site.author}</footer>
+  </body>
+</html>

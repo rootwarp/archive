@@ -1,0 +1,51 @@
+---
+import { render } from 'astro:content';
+import Page from '../../layouts/Page.astro';
+import { withoutNumber } from '../../../plugins/markdown.mjs';
+import { day, getPosts, minutes, postUrl, site, tagUrl } from '../../site';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post, i) => ({
+    params: { id: post.id },
+    props: { post, newer: posts[i - 1], older: posts[i + 1] },
+  }));
+}
+const { post, newer, older } = Astro.props;
+const { title, description, date, tags } = post.data;
+const { Content, headings } = await render(post);
+const contents = headings.filter(({ depth, slug }) => depth === 2 && slug !== 'footnote-label');
+---
+
+<Page title={title} description={description} article>
+  <article>
+    <h1>{title}</h1>
+    <dl class="facts">
+      <div><dt>Created</dt><dd><time datetime={date.toISOString()}>{day(date)}</time></dd></div>
+      <div><dt>Author</dt><dd>{site.author}</dd></div>
+      <div>
+        <dt>Topic</dt>
+        <dd>{tags.map((tag, i) => <>{i > 0 && ', '}<a href={tagUrl(tag)}>{tag}</a></>)}</dd>
+      </div>
+      <div><dt>Length</dt><dd>{minutes(post)} min</dd></div>
+    </dl>
+    <nav class="numbered" aria-labelledby="contents">
+      <div class="number" aria-hidden="true">0</div>
+      <div class="body">
+        <h2 id="contents">Contents</h2>
+        <ol class="contents">
+          {contents.map(({ slug, text }, i) => (
+            <li><span aria-hidden="true">{i + 1}</span><a href={`#${slug}`}>{withoutNumber(text)}</a></li>
+          ))}
+        </ol>
+      </div>
+    </nav>
+    <Content />
+  </article>
+  <nav class="neighbours" aria-label="Other posts">
+    <dl class="facts">
+      {newer && <div><dt>Newer</dt><dd><a href={postUrl(newer)}>{newer.data.title}</a></dd></div>}
+      {older && <div><dt>Older</dt><dd><a href={postUrl(older)}>{older.data.title}</a></dd></div>}
+    </dl>
+  </nav>
+</Page>
