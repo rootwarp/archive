@@ -4,13 +4,23 @@
   <header class="page-header">
     <div class="meta">
       <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date | time.Format "Jan 2, 2006" }}</time>
+      <span>{{ .ReadingTime }} min read</span>
       {{ partial "taxonomy/tags.html" (.GetTerms "tags") }}
     </div>
     <h1>{{ .Title }}</h1>
   </header>
 
-  <div class="prose">
-    {{ .Content }}
+  <div class="post-body">
+    {{- /* Short posts with fewer than three headings get no contents list */}}
+    {{- if ge (len (findRE `<h[23] ` .Content)) 3 }}
+    <details class="toc">
+      <summary>Contents</summary>
+      {{ .TableOfContents }}
+    </details>
+    {{- end }}
+    <div class="prose">
+      {{ .Content }}
+    </div>
   </div>
 
   <footer class="post-footer">

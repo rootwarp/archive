@@ -12,6 +12,9 @@
       {{- range sort .Site.Params.social "weight" }}
       <a href="{{ .url }}" rel="me noopener">{{ .name | lower }}</a>
       {{- end }}
+      {{- with .Site.Home.OutputFormats.Get "rss" }}
+      <a href="{{ .RelPermalink }}" type="{{ .MediaType }}">rss</a>
+      {{- end }}
     </nav>
   </div>
 </header>
