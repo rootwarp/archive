@@ -3,13 +3,18 @@
   --ground: light-dark(#e8e8e6, #141413);
   --ink: light-dark(#111, #deded9);
   --muted: light-dark(#4a4a48, #a3a39e);
-  /* The one colour: numbers and link underlines. Drawings stay in ink. */
+  /* The one colour: numbers, link underlines and highlights. Drawings stay in ink. */
   --red: light-dark(#c4161c, #ff6b5e);
   --track: light-dark(#c9c9c6, #3a3a38);
+  /* Paper grain and a red pencil line, drawn for each theme */
+  --paper: url('../textures/paper-light.webp');
+  --pencil: url('../textures/line-light.webp');
   --font: 'Geist Mono Variable', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
+  --paper: url('../textures/paper-dark.webp');
+  --pencil: url('../textures/line-dark.webp');
 }
 
 * {
@@ -22,7 +27,7 @@ body {
   max-width: 940px;
   margin: 0 auto;
   padding: 40px max(20px, 5vw) 72px;
-  background: var(--ground);
+  background: var(--ground) var(--paper) 0 0 / 240px;
   color: var(--ink);
   font: 16px/1.65 var(--font);
   -webkit-text-size-adjust: 100%;
@@ -56,13 +61,15 @@ pre {
   font: inherit;
 }
 
+/* A link's underline is a pencil line. It needs an inline link to follow the text. */
 a {
+  padding-bottom: 2px;
+  background: var(--pencil) 0 100% / 240px 5px repeat-x;
   color: inherit;
-  text-decoration-color: var(--red);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
+  text-decoration: none;
+}
+a:has(> code) {
+  padding-bottom: 5px;
 }
 /* The shadows widen the block by 4px a side without moving the text around it. */
 a:hover {
@@ -70,7 +77,8 @@ a:hover {
   background: var(--red);
   color: var(--ground);
   filter: drop-shadow(4px 0 0 var(--red)) drop-shadow(-4px 0 0 var(--red));
-  text-decoration-color: transparent;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 :focus-visible {
   outline: 3px solid var(--red);
@@ -111,9 +119,13 @@ header.site nav {
   margin: 0 -6px;
   padding: 10px 6px;
 }
+footer.site a {
+  background-origin: content-box;
+  background-clip: content-box;
+}
 /* The menu's place says what it is. Everywhere else a link is underlined. */
 header.site a {
-  text-decoration: none;
+  background: none;
 }
 header.site .name {
   margin-right: auto;
@@ -248,14 +260,13 @@ footer.site nav {
   gap: 4px 28px;
 }
 .contents li {
-  display: grid;
-  grid-template-columns: 3ch 1fr;
+  position: relative;
+  padding-left: 3ch;
 }
 .contents span {
+  position: absolute;
+  left: 0;
   color: var(--red);
-}
-.contents a {
-  justify-self: start;
 }
 
 /* News: the date hangs where a section's number would */
@@ -311,7 +322,7 @@ sup {
   line-height: 0;
 }
 sup a {
-  padding: 0 2px;
+  padding: 0 2px 2px;
 }
 /* The posts put a link to the source right under each code block. */
 pre + ul {
@@ -355,7 +366,9 @@ figure img {
 }
 figure > a {
   display: block;
+  padding: 0;
 }
+figure > a,
 figure > a:hover {
   background: none;
   filter: none;
