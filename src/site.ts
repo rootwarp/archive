@@ -12,6 +12,8 @@ export const site = {
   since: 2024,
   github: 'https://github.com/rootwarp/',
   x: 'https://x.com/rootwarp/',
+  /** Google Analytics Measurement ID, 'G-…'. While empty, no page loads Google Analytics. */
+  analyticsId: '',
 };
 
 /** Published posts, newest first. Drafts show only while previewing. */

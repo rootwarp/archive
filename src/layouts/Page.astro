@@ -11,6 +11,8 @@ interface Props {
 const { title, description = site.description, article = false } = Astro.props;
 const fullTitle = title ? `${title} · ${site.title}` : site.title;
 const url = new URL(Astro.url.pathname, Astro.site);
+// Only the published build counts visits, not `npm run dev`.
+const analyticsId = import.meta.env.PROD && site.analyticsId;
 const menu = [
   ['index', '/'],
   ['about', '/about/'],
@@ -47,6 +49,17 @@ const menu = [
       }
       showTheme();
     </script>
+    {analyticsId && (
+      <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${analyticsId}`}></script>
+      <script is:inline define:vars={{ analyticsId }}>
+        window.dataLayer = window.dataLayer || [];
+        // Global on purpose: gtag.js expects the arguments object itself.
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        // `npm run preview` serves the same build: count only the real address.
+        if (location.hostname === 'archive.rootwarp.xyz') gtag('config', analyticsId);
+      </script>
+    )}
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
