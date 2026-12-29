@@ -14,8 +14,6 @@ const url = new URL(Astro.url.pathname, Astro.site);
 const menu = [
   ['index', '/'],
   ['about', '/about/'],
-  ['github', site.github],
-  ['x', site.x],
   ['rss', '/index.xml'],
 ];
 ---
@@ -66,7 +64,13 @@ const menu = [
       </div>
     </header>
     <main id="main"><slot /></main>
-    <footer class="site">{site.since}–{new Date().getFullYear()} {site.author}</footer>
+    <footer class="site">
+      <span>© {site.since}–{new Date().getFullYear()} {site.author}</span>
+      <nav aria-label="Profiles">
+        <a href={site.github}>github</a>
+        <a href={site.x}>x</a>
+      </nav>
+    </footer>
     <script is:inline>
       const themeButtons = document.querySelectorAll('.theme button');
       function markTheme() {
