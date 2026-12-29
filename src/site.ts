@@ -13,7 +13,7 @@ export const site = {
   github: 'https://github.com/rootwarp/',
   x: 'https://x.com/rootwarp/',
   /** Google Analytics Measurement ID, 'G-…'. While empty, no page loads Google Analytics. */
-  analyticsId: '',
+  analyticsId: 'G-S6MDRNXMKD',
 };
 
 /** Published posts, newest first. Drafts show only while previewing. */
