@@ -259,21 +259,16 @@ footer.site nav {
 }
 
 /* News: the date hangs where a section's number would */
-.news,
-.stories {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
 .news {
-  padding-top: 20px;
+  margin: 0;
+  padding: 20px 0 0;
+  list-style: none;
 }
 .news li {
   display: grid;
   grid-template-columns: 112px minmax(0, 72ch);
 }
-.news li + li,
-.stories li + li {
+.news li + li {
   margin-top: 30px;
 }
 .news a {
@@ -285,16 +280,17 @@ footer.site nav {
   font-size: 14px;
 }
 .news p,
-.stories :is(h3, p) {
+.stories p {
   margin: 0;
 }
-.news p + p,
-.stories p {
+.stories h2 {
+  margin-bottom: 6px;
+}
+.stories p + p {
   margin-top: 6px;
 }
 .note {
   grid-column: 2;
-  margin: 0;
 }
 
 /* Article text */

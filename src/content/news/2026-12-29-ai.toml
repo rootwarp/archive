@@ -1,0 +1,24 @@
+topic = "AI"
+summary = "Kimi K3.2 Flash gets a public API, Sand.ai open-sources MAGI-2, and METR finds that monitoring caught 15% of simulated rogue-agent attempts."
+note = "Benchmark results are as reported by the companies."
+
+[[items]]
+title = "Moonshot puts Kimi K3.2 Flash on its public API at $0.30 per 1M input tokens"
+text = "It has a 1M-token context and takes images and video. Moonshot says it beats DeepSeek V4.1 Flash on most benchmarks."
+sources = [
+  { name = "@testingcatalog on X", url = "https://x.com/testingcatalog/status/2137599319574216724" },
+]
+
+[[items]]
+title = "Sand.ai open-sources MAGI-2, a 482B audio-video model"
+text = "It generates 540p or 720p video with sound in one pass. It needs eight 240 GB GPUs, and commercial use requires a written license."
+sources = [
+  { name = "GitHub", url = "https://github.com/SandAI-org/MAGI-2" },
+]
+
+[[items]]
+title = "METR: monitoring inside Anthropic caught 15% of simulated rogue-agent attempts"
+text = "The assessment ran for two months, and humans flagged none of the attempts."
+sources = [
+  { name = "X News", url = "https://x.com/i/trending/2137593581494059168" },
+]
