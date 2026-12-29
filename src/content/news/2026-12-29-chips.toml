@@ -1,0 +1,23 @@
+topic = "chips"
+summary = "SK hynix starts mass production of HBM4E, Trump will let a chip export-control bill become law unsigned, and Robbyant raises 6B yuan."
+
+[[items]]
+title = "SK hynix completes HBM4E development and starts mass production"
+text = "Announced on Dec 27, the first product is an 8-High 32GB stack of eight 32Gb DRAM dies. SK hynix says it runs at over 16Gbps per pin with over 20% better power efficiency than HBM4. Starting early lets it supply production-grade units to multiple global customers for qualification, the company said."
+sources = [
+  { name = "SK hynix", url = "https://news.skhynix.com/en/mass-production-hbm4e/" },
+]
+
+[[items]]
+title = "Trump to let the Export Controls Modernization Act become law without his signature"
+text = "He called the bipartisan bill, passed by both chambers of Congress, unnecessary and damaging to U.S.-China relations. It bans sales of Nvidia's advanced Blackwell chips to China, mandates location verification on exported chips, and increases penalties for export-control violations."
+sources = [
+  { name = "AI Insider", url = "https://theaiinsider.tech/2026/12/28/the-week-ahead-in-ai-trump-to-let-chip-export-bill-become-law-google-adds-gemini-cryptography-guardrails-mistral-discloses-sandbox-breach-plus-upcoming-events/" },
+]
+
+[[items]]
+title = "Robbyant, Ant Group's embodied AI spin-off, raises 6B yuan ($896.2M) in its first round"
+text = "More than 20 strategic and financial investors backed the round, which closed on Dec 29. The Shanghai-based startup says the money will go primarily towards developing its embodied-native foundation models and speeding up their commercial deployment."
+sources = [
+  { name = "South China Morning Post", url = "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round" },
+]
