@@ -1,0 +1,29 @@
+---
+import Page from '../../layouts/Page.astro';
+import { getNews, newsUrl } from '../../site';
+
+const news = await getNews();
+---
+
+<Page title="News" description="Industry news, once a day: security, software upgrades, blockchain and AI.">
+  <h1>News</h1>
+  <p>Industry news, once a day. My articles are in the <a href="/">index</a>.</p>
+  <ol class="news">
+    {
+      news.map((digest) => (
+        <li>
+          <div class="when">
+            <a href={newsUrl(digest)}><time datetime={digest.id}>{digest.id}</time></a>
+            <span class="muted">{digest.data.lead}</span>
+          </div>
+          <div>
+            <p>{digest.data.summary}</p>
+            <p class="muted">
+              {digest.data.topics.map(({ name, items }) => `${name} ${items.length}`).join(', ')}
+            </p>
+          </div>
+        </li>
+      ))
+    }
+  </ol>
+</Page>
