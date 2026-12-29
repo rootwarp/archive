@@ -1,0 +1,9 @@
+topic = "security"
+summary = "Crypto had its busiest holiday on record for hacks: 13 incidents and more than $8M lost, not counting the Coinbase theft."
+
+[[items]]
+title = "The busiest holiday on record for crypto hacks: 13 incidents"
+text = "More than $8M was lost over Dec 24–26, not counting the Coinbase theft. Most were key, access and approval failures, so revoke stale approvals."
+sources = [
+  { name = "X News", url = "https://x.com/i/trending/2137547934287708421" },
+]

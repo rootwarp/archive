@@ -1,51 +1,61 @@
 ---
 import Page from '../../layouts/Page.astro';
 import Section from '../../components/Section.astro';
-import { getNews, newsUrl } from '../../site';
+import { getNews, newsDay, newsUrl } from '../../site';
 
 export async function getStaticPaths() {
   const news = await getNews();
-  return news.map((digest, i) => ({
-    params: { id: digest.id },
-    props: { digest, newer: news[i - 1], older: news[i + 1] },
-  }));
+  return news.map((post) => {
+    const sameTopic = news.filter(({ data }) => data.topic === post.data.topic);
+    const i = sameTopic.indexOf(post);
+    return {
+      params: { id: post.id },
+      props: {
+        post,
+        sameDay: news.filter((other) => other !== post && newsDay(other) === newsDay(post)),
+        newer: sameTopic[i - 1],
+        older: sameTopic[i + 1],
+      },
+    };
+  });
 }
-const { digest, newer, older } = Astro.props;
-const { summary, topics, note } = digest.data;
-const title = `News, ${digest.id}`;
+const { post, sameDay, newer, older } = Astro.props;
+const { topic, summary, note, items } = post.data;
+const title = `${topic[0].toUpperCase()}${topic.slice(1)} news, ${newsDay(post)}`;
 ---
 
 <Page title={title} description={summary} article>
   <h1>{title}</h1>
   <dl class="facts">
-    <div><dt>Topics</dt><dd>{topics.map(({ name }) => name).join(', ')}</dd></div>
-    <div><dt>Items</dt><dd>{topics.flatMap(({ items }) => items).length}</dd></div>
+    <div><dt>Topic</dt><dd>{topic}</dd></div>
+    <div><dt>Items</dt><dd>{items.length}</dd></div>
     <div><dt>Compiled</dt><dd>with Grok, from X and web search</dd></div>
     <div><dt>Summary</dt><dd>{summary}</dd></div>
   </dl>
-  {
-    topics.map(({ name, items }, i) => (
-      <Section number={i + 1} title={name[0].toUpperCase() + name.slice(1)}>
-        <ul class="stories">
-          {items.map(({ title, text, sources }) => (
-            <li>
-              <h3>{title}</h3>
-              <p>{text}</p>
-              <p class="muted">
-                {sources.map(({ name, url }, j) => <>{j > 0 && ', '}<a href={url}>{name}</a></>)}
-              </p>
-            </li>
-          ))}
-        </ul>
-      </Section>
-    ))
-  }
-  {note && <div class="numbered"><p class="body muted note">{note}</p></div>}
-  {(newer || older) && (
-    <nav class="neighbours" aria-label="Other days">
+  <div class="stories">
+    {
+      items.map(({ title, text, sources }, i) => (
+        <Section number={i + 1} title={title}>
+          <p>{text}</p>
+          <p class="muted">
+            {sources.map(({ name, url }, j) => <>{j > 0 && ', '}<a href={url}>{name}</a></>)}
+          </p>
+        </Section>
+      ))
+    }
+    {note && <div class="numbered"><p class="muted note">{note}</p></div>}
+  </div>
+  {(sameDay.length > 0 || newer || older) && (
+    <nav class="neighbours" aria-label="Other news">
       <dl class="facts">
-        {newer && <div><dt>Newer</dt><dd><a href={newsUrl(newer)}>{newer.id}</a></dd></div>}
-        {older && <div><dt>Older</dt><dd><a href={newsUrl(older)}>{older.id}</a></dd></div>}
+        {sameDay.length > 0 && (
+          <div>
+            <dt>Same day</dt>
+            <dd>{sameDay.map((other, i) => <>{i > 0 && ', '}<a href={newsUrl(other)}>{other.data.topic}</a></>)}</dd>
+          </div>
+        )}
+        {newer && <div><dt>Newer</dt><dd><a href={newsUrl(newer)}>{newsDay(newer)}</a></dd></div>}
+        {older && <div><dt>Older</dt><dd><a href={newsUrl(older)}>{newsDay(older)}</a></dd></div>}
       </dl>
     </nav>
   )}

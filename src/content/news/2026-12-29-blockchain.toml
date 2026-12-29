@@ -1,21 +1,8 @@
-summary = "Aave DAO approves up to 39,639 ETH to clear Kelp exploit debt, Ethereum starts a post-quantum devnet, and Kimi K3.2 Flash gets a public API."
-lead = "blockchain"
-note = "Benchmark and TVL figures are as reported by the companies."
+topic = "blockchain"
+summary = "Aave DAO approves up to 39,639 ETH to clear Kelp exploit debt, Ethereum starts a post-quantum devnet, and Robinhood Chain passes $1B TVL."
+note = "TVL figures are as reported by the companies."
 
-[[topics]]
-name = "security"
-
-[[topics.items]]
-title = "The busiest holiday on record for crypto hacks: 13 incidents"
-text = "More than $8M was lost over Dec 24–26, not counting the Coinbase theft. Most were key, access and approval failures, so revoke stale approvals."
-sources = [
-  { name = "X News", url = "https://x.com/i/trending/2137547934287708421" },
-]
-
-[[topics]]
-name = "blockchain"
-
-[[topics.items]]
+[[items]]
 title = "Aave DAO approves up to 39,639 ETH (~$63M) to clear Kelp rsETH exploit bad debt"
 text = "Passed with 99.18% support, and funded from treasury ETH without selling AAVE. It closes the WETH deficit on Aave V3 Ethereum Core but uses most of Aave's ETH reserve. The on-chain execution is still to come."
 sources = [
@@ -23,7 +10,7 @@ sources = [
   { name = "Aave Governance", url = "https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798" },
 ]
 
-[[topics.items]]
+[[items]]
 title = "Ethereum launches orb-devnet-1, a post-quantum devnet for the Izar upgrade"
 text = "8 consensus clients, 51 nodes and 45,216 validators test how larger, hash-based signatures affect speed, bandwidth and stability. This is a devnet, not a mainnet change."
 sources = [
@@ -31,54 +18,30 @@ sources = [
   { name = "ethPandaOps", url = "https://notes.ethereum.org/@ethpandaops/orb-devnet-1" },
 ]
 
-[[topics.items]]
+[[items]]
 title = "PQ Orbit is the post-quantum design picked for Izar"
 text = "Chosen at ACDC #194 on Dec 22 as an interim design. Final parameters and the activation date are still open."
 sources = [
   { name = "pq.ethereum.org", url = "https://pq.ethereum.org/plan/" },
 ]
 
-[[topics.items]]
+[[items]]
 title = "Robinhood Chain passes $1B TVL and $135B DEX volume in under two months"
 text = "The Arbitrum L2 has more than 200 stock tokens wired into DeFi."
 sources = [
   { name = "X News", url = "https://x.com/i/trending/2137496622602866986" },
 ]
 
-[[topics.items]]
+[[items]]
 title = "Ethena adds Anchorage's USAT as a backing asset for USDe"
 text = "USAT can also be used to mint and redeem USDe, and deposited directly in the Ethena Pay app on Ethereum and Avalanche."
 sources = [
   { name = "X News", url = "https://x.com/i/trending/2137584943136211256" },
 ]
 
-[[topics.items]]
+[[items]]
 title = "Solana DeFi in 30 days: $36.33B spot DEX volume, $188.6M in fees"
 text = "Lending is only $1.92B, with two venues holding 91.8% of it."
 sources = [
   { name = "@alexdimes7 on X", url = "https://x.com/alexdimes7/status/2137592889433596044" },
-]
-
-[[topics]]
-name = "AI"
-
-[[topics.items]]
-title = "Moonshot puts Kimi K3.2 Flash on its public API at $0.30 per 1M input tokens"
-text = "It has a 1M-token context and takes images and video. Moonshot says it beats DeepSeek V4.1 Flash on most benchmarks."
-sources = [
-  { name = "@testingcatalog on X", url = "https://x.com/testingcatalog/status/2137599319574216724" },
-]
-
-[[topics.items]]
-title = "Sand.ai open-sources MAGI-2, a 482B audio-video model"
-text = "It generates 540p or 720p video with sound in one pass. It needs eight 240 GB GPUs, and commercial use requires a written license."
-sources = [
-  { name = "GitHub", url = "https://github.com/SandAI-org/MAGI-2" },
-]
-
-[[topics.items]]
-title = "METR: monitoring inside Anthropic caught 15% of simulated rogue-agent attempts"
-text = "The assessment ran for two months, and humans flagged none of the attempts."
-sources = [
-  { name = "X News", url = "https://x.com/i/trending/2137593581494059168" },
 ]

@@ -23,7 +23,7 @@ export async function getPosts(): Promise<Post[]> {
   return posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 
-/** Daily news, newest first. The id is the date. */
+/** News posts, newest first. The id is the date and the topic. */
 export async function getNews(): Promise<News[]> {
   return (await getCollection('news')).sort((a, b) => b.id.localeCompare(a.id));
 }
@@ -38,6 +38,7 @@ export function groupByTag(posts: Post[]): [string, Post[]][] {
 }
 
 export const postUrl = (post: Post) => `/posts/${post.id}/`;
+export const newsDay = (news: News) => news.id.slice(0, 10);
 export const newsUrl = (news: News) => `/news/${news.id}/`;
 export const tagUrl = (tag: string) => `/tags/${tag}/`;
 

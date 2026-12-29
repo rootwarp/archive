@@ -14,27 +14,24 @@ npm run build    # the site as it is published, in dist/
 
 A push to `main` builds and publishes the site.
 
-## Add a day of news
+## Add news
 
-Create `src/content/news/2026-12-30.toml`. The file name is the date and the address, `/news/2026-12-30/`.
+Each day has one post per topic. Create `src/content/news/2026-12-30-security.toml`. The file name is the date and the topic, and becomes the address, `/news/2026-12-30-security/`.
 
 ```toml
+topic = "security"
 summary = "One or two lines, shown in the list."
-lead = "security"
 note = "Optional remark under the stories."
 
-[[topics]]
-name = "security"
-
-[[topics.items]]
+[[items]]
 title = "Headline"
 text = "One to three sentences."
 sources = [{ name = "Site name", url = "https://example.com/story" }]
 ```
 
-- **Topics** are shown in the order written. Repeat `[[topics]]` for the next one, and `[[topics.items]]` for each story.
-- **`lead`** is the topic of the main story, shown under the date in the list.
-- A missing source, or a `lead` that is not one of the topics, stops the build.
+- Repeat `[[items]]` for each story. They are numbered in the order written.
+- Write a topic the same way every day, as posts on one topic link to each other.
+- A story without a source stops the build.
 
 ## Add a post
 
