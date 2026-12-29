@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 export type Post = CollectionEntry<'posts'>;
+export type News = CollectionEntry<'news'>;
 
 export const site = {
   title: 'archive @rootwarp',
@@ -22,6 +23,11 @@ export async function getPosts(): Promise<Post[]> {
   return posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 
+/** Daily news, newest first. The id is the date. */
+export async function getNews(): Promise<News[]> {
+  return (await getCollection('news')).sort((a, b) => b.id.localeCompare(a.id));
+}
+
 /** Topics with their posts, the most used first. */
 export function groupByTag(posts: Post[]): [string, Post[]][] {
   const tags = new Map<string, Post[]>();
@@ -32,6 +38,7 @@ export function groupByTag(posts: Post[]): [string, Post[]][] {
 }
 
 export const postUrl = (post: Post) => `/posts/${post.id}/`;
+export const newsUrl = (news: News) => `/news/${news.id}/`;
 export const tagUrl = (tag: string) => `/tags/${tag}/`;
 
 /** The calendar day in Seoul, where the posts are written: 2026-10-18. */

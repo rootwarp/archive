@@ -258,6 +258,45 @@ footer.site nav {
   justify-self: start;
 }
 
+/* News: the date hangs where a section's number would */
+.news,
+.stories {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.news {
+  padding-top: 20px;
+}
+.news li {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 72ch);
+}
+.news li + li,
+.stories li + li {
+  margin-top: 30px;
+}
+.news a {
+  font-weight: 700;
+}
+/* The one smaller text on the site */
+.when .muted {
+  display: block;
+  font-size: 14px;
+}
+.news p,
+.stories :is(h3, p) {
+  margin: 0;
+}
+.news p + p,
+.stories p {
+  margin-top: 6px;
+}
+.note {
+  grid-column: 2;
+  margin: 0;
+}
+
 /* Article text */
 article .body {
   overflow-wrap: break-word;
@@ -356,6 +395,16 @@ figcaption {
   }
   .number:not(:empty) + .body > h2 {
     padding-left: 3ch;
+  }
+  .news li {
+    display: block;
+  }
+  .when .muted {
+    display: inline;
+    margin-left: 24px;
+  }
+  .news p {
+    margin-top: 6px;
   }
   .formula {
     padding-left: 0;
