@@ -1,0 +1,43 @@
+topic = "AI"
+summary = "Anthropic pulls an undisclosed device check from Claude Desktop, five AI CEOs agree to testify in Congress, and Telegram open-sources TinyASR."
+note = "Model sizes and speeds are as reported by the developers."
+
+[[items]]
+title = "Anthropic removes an undisclosed device check from Claude Desktop"
+text = "The fraud-prevention test, known as Umber Finch, ran from Dec 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts using the app. It collected machine IDs, hardware serial numbers and system settings, but Anthropic says it did not read chats or documents. The company says it is deleting the data."
+sources = [
+  { name = "Claude Help Center", url = "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" },
+  { name = "SiliconANGLE", url = "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/" },
+  { name = "The Decoder", url = "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/" },
+]
+
+[[items]]
+title = "Five AI CEOs agree to testify before a House committee on Feb 9"
+text = "Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai and Dario Amodei will take questions from the House Energy and Commerce Committee, The New York Times reported."
+sources = [
+  { name = "The Next Web", url = "https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg" },
+]
+
+[[items]]
+title = "Telegram open-sources TinyASR, on-device speech recognition for 75 languages"
+text = "Each model is about 30–38 MiB. The code and models are under Apache 2.0."
+sources = [
+  { name = "Hugging Face", url = "https://huggingface.co/TelegramMessenger/TinyASR" },
+  { name = "GitHub", url = "https://github.com/dkaraush/tinyasr" },
+]
+
+[[items]]
+title = "OpenBMB open-sources MiniCPM-o 5.5"
+text = "The weights came out on Dec 29 under Apache 2.0, six days after the API. It is built on a 35B-A3B mixture-of-experts architecture."
+sources = [
+  { name = "GitHub", url = "https://github.com/OpenBMB/MiniCPM-o" },
+  { name = "Hugging Face", url = "https://huggingface.co/openbmb/MiniCPM-o-5_5" },
+]
+
+[[items]]
+title = "Codex Cloud previews iPhone and iPad apps in the browser"
+text = "No Xcode is needed to try an app while building it. Signing and installing the native app still takes a Mac with Xcode. It is open to ChatGPT Plus, Pro and Business subscribers with Codex Cloud access."
+sources = [
+  { name = "The Decoder", url = "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/" },
+  { name = "OpenAI Help Center", url = "https://help.openai.com/en/articles/20001545-using-codex-cloud" },
+]

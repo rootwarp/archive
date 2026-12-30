@@ -1,0 +1,48 @@
+topic = "chips"
+summary = "Google expects to match Nvidia's AI chip output in 2027, Broadcom reportedly lends Oracle up to $15.7B for OpenAI's chips, and the Pentagon takes CXMT off its military list."
+note = "The Google and Oracle stories rest on unnamed sources, and the Omdia figures are forecasts."
+
+[[items]]
+title = "Google expects its AI chip output to roughly match Nvidia's in 2027"
+text = "Reuters cites two people familiar with its plans, and Google declined to comment. Meta has also agreed to lease most of the 2027 TPU capacity held by Crux AI, a joint venture backed by Google and Blackstone, according to another person."
+sources = [
+  { name = "Reuters via The Korea Times", url = "https://www.koreatimes.co.kr/world/20261230/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist" },
+]
+
+[[items]]
+title = "Broadcom to lend Oracle up to $15.7B to buy OpenAI's Jalapeño chips, report says"
+text = "The Information reported the loan. Reuters could not verify it, but Oracle disclosed a loan agreement of the same size earlier in December without naming the supplier."
+sources = [
+  { name = "Reuters via WHBL", url = "https://whbl.com/2026/12/29/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports/" },
+]
+
+[[items]]
+title = "Pentagon removes Chinese DRAM maker CXMT from its military company list"
+text = "The notice, published on Dec 29, cites an August appeals court ruling in a case brought by Hesai, and says CXMT could be relisted on other grounds. A separate ban on federal purchases of electronics with CXMT chips still starts on Dec 23, 2027."
+sources = [
+  { name = "Federal Register", url = "https://public-inspection.federalregister.gov/2026-26493.pdf" },
+  { name = "Tech Times", url = "https://www.techtimes.com/articles/333087/20261228/pentagon-drops-chinese-chipmaker-cxmt-military-list-federal-chip-ban-still-names-it.htm" },
+]
+
+[[items]]
+title = "Huawei expects record 2026 revenue of over 1 trillion yuan"
+text = "Rotating Chairman Eric Xu gave the figure in the company's New Year message. He also described \"a heated scramble for resources critical to AI around the world.\""
+sources = [
+  { name = "Huawei", url = "https://www.huawei.com/en/special-release/new-year-message-2027" },
+  { name = "TrendForce", url = "https://www.trendforce.com/news/2026/12/30/news-huawei-echoes-smics-warning-flags-prolonged-tightness-in-advanced-chipmaking-processes-equipment-and-materials/" },
+]
+
+[[items]]
+title = "Omdia sees Nvidia's share of HBM demand falling to 43% in 2027"
+text = "That is down from 71% in 2025 and 57% in 2026, as AMD, Alphabet and other chip developers buy more. Omdia expects 2027 HBM prices to be 50% to 90% above 2026 levels."
+sources = [
+  { name = "24/7 Wall St.", url = "https://247wallst.com/investing/2026/12/28/nvidias-grip-on-ai-memory-is-set-to-slip-from-71-to-43/" },
+  { name = "Block Media", url = "https://www.blockmedia.co.kr/archives/1183995" },
+]
+
+[[items]]
+title = "China accuses Taiwan's ruling party of betraying its chip industry over the US export bill"
+text = "Beijing's Taiwan Affairs Office said on Dec 30 that the US move will \"inevitably\" affect Taiwan's semiconductor supply chain. China has warned of countermeasures if the bill is implemented."
+sources = [
+  { name = "Reuters via SRN News", url = "https://srnnews.com/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/" },
+]

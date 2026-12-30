@@ -1,0 +1,46 @@
+topic = "security"
+summary = "Google says an attacker copied code from two Gemini 4 models, PaperCut patches seven flaws after zero-day attacks, and Citrix tells cloud customers to rotate credentials."
+
+[[items]]
+title = "Attacker copies code of Gemini 4 Hydrogen and Carbon from a Google test environment"
+text = "The attacker got in on Dec 24 and 25 through a vulnerability involving an employee credential. Google says it found no sign of model tampering or access to customer, user or training data. Alphabet reported it to the SEC as a material cybersecurity incident."
+sources = [
+  { name = "Google", url = "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" },
+  { name = "Alphabet 8-K", url = "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm" },
+]
+
+[[items]]
+title = "PaperCut patches seven NG/MF flaws after attacks on internet-facing servers"
+text = "Chaining several of them can let an attacker run code remotely. Update to 26.0.8 or 25.0.15, and keep servers off the internet until then. Versions 24 and older get no fix."
+sources = [
+  { name = "PaperCut", url = "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/" },
+]
+
+[[items]]
+title = "Citrix Endpoint Management cloud breached on Dec 24, customer data copied"
+text = "The attacker used CVE-2026-90436, a flaw in Apache Axis. All cloud customers should rotate every credential, key and certificate stored in the service. Self-hosted XenMobile Server needs a separate patch, as attacks on it have been seen."
+sources = [
+  { name = "Beazley Security", url = "https://labs.beazley.security/advisories/BSL-A1278" },
+  { name = "Citrix", url = "https://support.citrix.com/external/article/CTX697472" },
+]
+
+[[items]]
+title = "Critical flaw in ByteDance's UI-TARS is exploited, and npm still ships the vulnerable code"
+text = "In HTTP mode, its MCP servers listen on every network interface without asking for credentials (CVE-2026-81735). ByteDance fixed the source in July but never published the fix to npm, then archived the project. Switch the servers to stdio mode."
+sources = [
+  { name = "Pluto Security", url = "https://pluto.security/blog/cvss-10-in-bytedance" },
+]
+
+[[items]]
+title = "Four Asian bank hacks led to about $20M in unauthorized transfers in 2026"
+text = "The largest took about $10M from Bank of Maharashtra accounts in India in mid-December. In the latest, Maybank Singapore will reimburse 138 accounts that lost S$227,000. The total is before recoveries or reimbursements."
+sources = [
+  { name = "CNBC", url = "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html" },
+]
+
+[[items]]
+title = "Wyoming declares an emergency over cyberattacks and activates the National Guard"
+text = "The governor's Dec 28 order cites four attacks since Dec 8, and some personal information was stolen. Wyoming is the fourth state to declare such an emergency, after Maryland, Missouri and Kansas."
+sources = [
+  { name = "Cowboy State Daily", url = "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/" },
+]

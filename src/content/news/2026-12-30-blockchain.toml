@@ -1,0 +1,48 @@
+topic = "blockchain"
+summary = "Coinbase puts its Christmas Day loss at $87.5M, a US judge halts single-stock perpetuals, and South Korea blocks Naver's takeover of Upbit operator Dunamu."
+
+[[items]]
+title = "Coinbase confirms it lost about $87.5M in the Christmas Day exploit"
+text = "Its post-mortem says the attacker tried 298 fake deposits across 54 accounts, using a flaw in how Coinbase verified Solana deposits. Coinbase stopped crediting them after 34 minutes. The loss was the company's own money, about 1% of its cash at the end of Q3."
+sources = [
+  { name = "Cointelegraph", url = "https://cointelegraph.com/news/what-happened-in-crypto-today" },
+  { name = "NewsBTC", url = "https://www.newsbtc.com/news/fake-solana-deposits-coinbase-loss" },
+]
+
+[[items]]
+title = "US judge halts CFTC approvals of single-stock perpetuals at Kalshi, Coinbase and Bitnomial"
+text = "The Dec 29 order holds until the case is decided. The judge found the CFTC likely acted unlawfully by classing the contracts as futures rather than swaps. The order says trading already tops $1B per day."
+sources = [
+  { name = "Court order", url = "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf" },
+  { name = "Bitcoin Magazine", url = "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase" },
+]
+
+[[items]]
+title = "South Korea blocks Naver Financial's takeover of Upbit operator Dunamu"
+text = "The Fair Trade Commission said the 15.1 trillion won ($11.3B) deal could substantially restrict competition in eight domestic markets. Upbit holds about 70% of the local crypto exchange market."
+sources = [
+  { name = "Cointelegraph", url = "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu" },
+  { name = "Finance Magnates", url = "https://www.financemagnates.com/cryptocurrency/exchange/south-korea-blocks-navers-takeover-of-upbit-operator-dunamu/" },
+]
+
+[[items]]
+title = "Ethereum will pause automatic attester slashings on Jan 7"
+text = "EIP-8560 is a safety measure in case a future AI model can forge validator signatures and trigger mass slashing. Node and validator operators must update before 06:27:35 UTC. Proposer slashings stay in effect."
+sources = [
+  { name = "Ethereum Foundation", url = "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727" },
+  { name = "EIP-8560", url = "https://eips.ethereum.org/EIPS/eip-8560" },
+]
+
+[[items]]
+title = "Initia shuts down its layer 1 and moves INIT to Ethereum"
+text = "Three exploits since October cost it about $6.8M, and the team says securing the network is no longer financially viable. INIT moves 1:1 to an ERC-20, with claims hoped for later in January."
+sources = [
+  { name = "The Block", url = "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994" },
+]
+
+[[items]]
+title = "Russia will make crypto exchanges and brokers withhold income tax from 2028"
+text = "Putin signed the law on Dec 28. It covers investors' trading profits, and also applies to trust managers."
+sources = [
+  { name = "Cointelegraph", url = "https://cointelegraph.com/news/what-happened-in-crypto-today" },
+]
