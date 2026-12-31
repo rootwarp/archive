@@ -1,0 +1,38 @@
+topic = "blockchain"
+summary = "Bittensor's co-founder pledges to repay users after a $39M hack, New York aligns its stablecoin rules with the GENIUS Act, and Vitalik Buterin details Ethereum's switch to quantum-safe wallets."
+note = "The Bittensor recovery figures and cause are as described by its co-founder, and the Ethereum and Zcash upgrades are plans."
+
+[[items]]
+title = "Bittensor co-founder pledges to reimburse users after an estimated $39M hack"
+text = "The theft of TAO forced the network to halt. Jacob Steeves said 91,000 TAO ($14.3M) was recovered and will be returned, while 159,000 TAO ($25M) moved off-chain. He said evidence points to a vulnerability in RISC Zero, a third-party zero-knowledge proof technology, and that the attacker exploited the wallet layer rather than core code."
+sources = [
+  { name = "Cointelegraph", url = "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack" },
+]
+
+[[items]]
+title = "New York will let approved companies self-certify stablecoins from Jan 18"
+text = "The Dec 30 update aligns the state's framework with the federal GENIUS Act. Companies with approved listing policies can list payment stablecoins from qualified US issuers and comparable foreign ones, but must notify the regulator, NYDFS, at least 10 business days before listing. Previously they needed individual approval."
+sources = [
+  { name = "Cointelegraph", url = "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout" },
+]
+
+[[items]]
+title = "Ethereum users will switch to quantum-safe keys in one transaction, Buterin says"
+text = "Funds will not need to move to a new address. The first transaction will carry signatures from both the old ECDSA key and a new leanSPHINCS key, handled behind the scenes by the wallet. Users can already change signing keys on a test network while keeping the same address."
+sources = [
+  { name = "The Block", url = "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064" },
+]
+
+[[items]]
+title = "Zcash co-founder aims to make its private transactions post-quantum within weeks"
+text = "Sean Bowe's proposed Hinoki upgrade would replace elliptic-curve cryptography in Zcash's zk-SNARKs with hash-based cryptography. It would replace the proofs in Ironwood, the newest shielded pool, which holds more than 90% of the shielded supply, according to blockchain explorer AtlasZEC."
+sources = [
+  { name = "Cointelegraph", url = "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks" },
+]
+
+[[items]]
+title = "21Shares closes its US Dogecoin, Ethereum Staking and Solana Staking ETFs"
+text = "TDOG, TETH and TSOL last trade on Jan 28, less than a year after launch. They will be liquidated on Feb 4, and remaining shareholders will be cashed out automatically at net asset value. The company said the move follows a routine review."
+sources = [
+  { name = "Decrypt", url = "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs" },
+]

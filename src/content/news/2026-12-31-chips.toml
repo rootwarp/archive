@@ -1,0 +1,31 @@
+topic = "chips"
+summary = "China's Innosilicon shows a DRAM-on-Logic chip with a claimed 32 TB/s of bandwidth, Broadcom turns to Frore to cool 3,000W AI chips, and Analog Devices buys a former Hynix plant in Oregon."
+note = "The Innosilicon and Frore figures are company claims, and the Moore Threads result is a single early benchmark."
+
+[[items]]
+title = "China's Innosilicon demos a DRAM-on-Logic chip with a claimed 32 TB/s of bandwidth"
+text = "Tom's Hardware says that equals 16 HBM4 stacks at 8 GT/s, assuming the figure is not a typo. Innosilicon showed it at a TSMC workshop in Munich and said it is an actual product, not just a technology demonstration. It did not disclose the chip's purpose or the customer."
+sources = [
+  { name = "Tom's Hardware", url = "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps" },
+]
+
+[[items]]
+title = "Broadcom and Frore build custom coldplates for AI chips that draw over 3,000W"
+text = "The direct-to-chip LiquidJet coldplates are made for Broadcom's next-generation 3.5D XDSiP packages and designed to remove up to 3,000W of heat. Frore says their thermal resistance is 0.0079°C/W."
+sources = [
+  { name = "Tom's Hardware", url = "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots" },
+]
+
+[[items]]
+title = "Analog Devices buys the vacant former Hynix plant in Eugene, Oregon, for $28M"
+text = "The sale deed was recorded on Dec 30. The company has not announced plans for the property. A spokesperson said it is still evaluating the site, and mentioned a future wafer fab as one possibility."
+sources = [
+  { name = "Eugene Weekly", url = "https://eugeneweekly.com/2026/12/30/massachusetts-company-buys-former-hynix-plant/" },
+]
+
+[[items]]
+title = "Moore Threads' S180 roughly matches the RTX 5060 in an early ray-tracing test"
+text = "The 96GB card scored 3462 in 3DMark Speed Way, in results shared on X by HXL. Tom's Hardware measured 3525 for Nvidia's RTX 5060 and 9071 for the RTX 5080. On paper, the S180's theoretical compute is in the ballpark of the RTX 5080."
+sources = [
+  { name = "Tom's Hardware", url = "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test" },
+]

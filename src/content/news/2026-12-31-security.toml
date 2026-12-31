@@ -1,0 +1,45 @@
+topic = "security"
+summary = "Five US agencies urge a quick move away from P-256 and Ed25519, Anthropic says it blocked attempts to breach its systems, and Google rolls out post-quantum TLS on Android."
+note = "The Anthropic story was first reported from an unnamed source before its CEO acknowledged it, and the details of the Zoho breach are the company's own."
+
+[[items]]
+title = "US agencies name the cryptography most at risk from AI advances"
+text = "Five agencies, including the NSA and NIST, called on Dec 30 for immediate mitigation of pairing-based cryptography, DSA and deprecated Diffie-Hellman groups. They also urged a quick transition away from prime-field elliptic curves other than P-384 and P-521, naming ECDH P-256, ECDSA P-256 and Ed25519. The statement follows weeks of speculation over AI-assisted cryptanalysis."
+sources = [
+  { name = "Cointelegraph", url = "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances" },
+]
+
+[[items]]
+title = "Anthropic blocks attempts to breach its systems, similar to the Gemini 4 code theft"
+text = "Reuters first reported it, citing a person familiar with the matter, and CEO Dario Amodei then acknowledged it on X. There is no evidence of material impact, and no source code, customer or employee data, models or weights were stolen or accessed without authorization. Amodei said Anthropic should greatly increase security investment even if it slows model development."
+sources = [
+  { name = "The Hacker News", url = "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html" },
+]
+
+[[items]]
+title = "Google rolls out post-quantum TLS key exchange on Android 12 and newer"
+text = "The hybrid X25519MLKEM768 becomes the preferred TLS 1.3 key exchange on supported devices through January, with P-384 preferred when it can't be negotiated. Android will also phase out trust in public ECDSA P-256 certificate authority certificates shortly after Chrome's transition, scheduled for March 15."
+sources = [
+  { name = "The Hacker News", url = "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html" },
+]
+
+[[items]]
+title = "Ubiquiti fixes 10 UniFi OS flaws in routers, gateways and firewalls"
+text = "The highest severity score is 9.6. Another flaw, CVE-2026-162357 (CVSS 9.0), lets an attacker with network access bypass authentication under certain conditions. Update to 6.1.13 or later on most devices, or 6.0.27 or later for UniFi OS Server; there is no evidence of exploitation in the wild."
+sources = [
+  { name = "The Hacker News", url = "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html" },
+]
+
+[[items]]
+title = "Zoho confirms attackers copied customer records through two employee accounts"
+text = "They took over the accounts through social engineering, and may have exposed contact, subscription, invoice and contract details. Zoho says no passwords, tokens, payment card or bank account numbers, or business data stored in its apps were exposed. It did not say how many customers are affected."
+sources = [
+  { name = "The Hacker News", url = "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html" },
+]
+
+[[items]]
+title = "Rhode Island cancels court dates until Jan 6 after a cyberattack"
+text = "The attack began on Dec 27 and took down the state judiciary's website, email and e-filing systems. The suspension covers the Supreme, Superior, Family, District and Workers' Compensation courts, but not the Traffic Tribunal. Courts remain open for emergency matters."
+sources = [
+  { name = "The Record", url = "https://therecord.media/rhode-island-cancels-court-dates-after-incident" },
+]

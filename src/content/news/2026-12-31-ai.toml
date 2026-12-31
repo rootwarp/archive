@@ -1,0 +1,31 @@
+topic = "AI"
+summary = "SpaceX engineers reportedly used Claude to train Grok, an anonymous user claims a proof of a central part of the Langlands program, and Alibaba releases Qwen-Audio-4."
+note = "The SpaceX story rests on unnamed current and former employees, the Langlands proof is not fully verified, and Xiaomi's factory figures are its own."
+
+[[items]]
+title = "SpaceX engineers used Claude to train Grok, report says"
+text = "The New York Times, citing current and former employees, says they found ways around Anthropic's repeated blocks for more than a year, sometimes through personal accounts or third-party services. One project aimed to collect a million examples of Claude completing coding tasks, and SpaceX shut the projects down after Anthropic complained. SpaceX shares fell 3.06% to $149.78 on Dec 30."
+sources = [
+  { name = "Decrypt", url = "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok" },
+]
+
+[[items]]
+title = "Anonymous GitHub user claims to prove a central part of the Langlands program"
+text = "The 18-million-line collection from \"constantterm\" passed six of eight verification checks, and the other two could not handle its size, MIT mathematician Andrew Sutherland said. \"Nothing was rejected,\" he wrote. Jack McCarthy found 4,400 files matching an earlier release by Anthropic mathematician Levent Alpöge, fueling speculation that Claude was involved, but that is not confirmed."
+sources = [
+  { name = "Decrypt", url = "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude" },
+]
+
+[[items]]
+title = "Alibaba's Qwen team releases Qwen-Audio-4, three speech models"
+text = "The Live model listens and speaks at the same time, and costs $0.039 per minute of active session. The others recognize speech in 153 languages with speaker labels, and generate it in 138 languages and 24 dialects. They are offered through a hosted API, and no downloadable weights were found."
+sources = [
+  { name = "MarkTechPost", url = "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/" },
+]
+
+[[items]]
+title = "Xiaomi says two humanoids folded 3,294 boxes in 20 hours at its car factory"
+text = "They ran its new Xiaomi-Robotics-2 model autonomously, but Xiaomi gave no figures for failed folds, human interventions or charging. Without task-specific fine-tuning, the model completed 52 of 96 attempts (54.2%) across 48 tasks. Xiaomi plans to open-source it but has not released weights or a paper."
+sources = [
+  { name = "Humanoids Daily", url = "https://www.humanoidsdaily.com/news/xiaomi-robotics-2-humanoids-20-hour-box-folding" },
+]
