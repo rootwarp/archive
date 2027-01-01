@@ -1,0 +1,38 @@
+topic = "blockchain"
+summary = "Ethereum researcher Justin Drake warns that roughly $500M in privacy pools could be at risk, Ethereum will stop creating 0x00 validators, and crypto funding fell about 40% in 2026."
+note = "Drake's warning is a personal assessment without publicly verifiable proof, the Heze upgrade has no mainnet date yet, and the Cambodian case rests on allegations."
+
+[[items]]
+title = "Ethereum researcher urges users to withdraw from Tornado Cash, RAILGUN and Privacy Pools"
+text = "Justin Drake warned that roughly $500M in pools relying on the BN254 elliptic curve could be vulnerable and drained within \"days or weeks.\" He stressed this was his personal view, not the Ethereum Foundation's position, and acknowledged he had provided no publicly verifiable proof. 0xbow disabled Privacy Pools V1 deposits as a precaution."
+sources = [
+  { name = "Cointelegraph", url = "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk" },
+]
+
+[[items]]
+title = "Ethereum's Heze upgrade will block new 0x00 validators, and ETH deposited for them will be lost"
+text = "Deposits that try to create a validator with 0x00 (BLS) withdrawal credentials will be skipped and cannot be recovered, including those still in the pending queue at activation. Heze is expected in 2027, but its mainnet date has not been set. The change is part of Ethereum's migration to post-quantum signatures."
+sources = [
+  { name = "Ethereum Foundation", url = "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators" },
+]
+
+[[items]]
+title = "Crypto funding fell about 40% in 2026, with fewer but larger deals"
+text = "Firms raised more than $12B across over 480 deals, compared with about $20B across 1,264 deals in 2025, according to The Block. Deal count fell 62%. The median disclosed round through Nov 30 was $8M, up from $5M in the same period of 2025."
+sources = [
+  { name = "The Block", url = "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118" },
+]
+
+[[items]]
+title = "Ethereum's share of real-world asset transfer volume drops from about 80% to 14%"
+text = "The Block compared January with November 2026, when Base led with 38% and Solana followed with 20%. Ethereum still holds the most real-world asset value. Excluding stablecoins, the onchain total grew from roughly $25B at the start of 2026 to $41.6B by the end of November."
+sources = [
+  { name = "The Block", url = "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979" },
+]
+
+[[items]]
+title = "Cambodia detains a North Korean man over alleged crypto transactions worth $1.21B"
+text = "Tong Kang Ryok, 25, is charged with online fraud, money laundering and using forged public documents, The Block reports, citing the Phnom Penh Post. He allegedly made 1,154 transactions involving 12,888.94 BTC over 19 months. He also allegedly took part in a scheme that lured US and Canadian nationals into remote investments."
+sources = [
+  { name = "The Block", url = "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079" },
+]

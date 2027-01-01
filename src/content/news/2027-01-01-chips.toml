@@ -1,0 +1,31 @@
+topic = "chips"
+summary = "Samsung, imec and ASML demonstrate curved chip wiring printed with High-NA EUV, Apple reportedly accepts a 30% Samsung memory price increase, and a lawsuit alleges Supermicro staff knew of chip smuggling to China."
+note = "The 2.5% frequency gain comes from a design study, the Apple price increase is according to Sigmaintell, and the Supermicro claims are allegations."
+
+[[items]]
+title = "Samsung, imec and ASML print curved chip wiring in a single High-NA EUV exposure"
+text = "Curvilinear metal interconnects can bend instead of running only in straight lines. An imec design study on its A10 (1nm-class) technology indicated a frequency gain of approximately 2.5%. That figure was not measured on an actual chip."
+sources = [
+  { name = "Tom's Hardware", url = "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process" },
+]
+
+[[items]]
+title = "Apple accepts Samsung's request to raise memory prices by about 30%, Sigmaintell says"
+text = "The market research firm expects mobile DRAM contract prices to return to double-digit growth in the first quarter of 2027."
+sources = [
+  { name = "DIGITIMES", url = "https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html" },
+]
+
+[[items]]
+title = "Investors' lawsuit alleges Supermicro employees knew Nvidia chips were smuggled to China"
+text = "Some allegedly knew for years, and the claimants also allege that an Nvidia employee inspecting data centers in Asia-Pacific was paid off. According to CBS News, one whistleblower alleged that middlemen offered colleagues $50,000 to $100,000. Another alluded to CEO Charles Liang's knowledge, saying he was hands on almost every deal."
+sources = [
+  { name = "Tom's Hardware", url = "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years" },
+]
+
+[[items]]
+title = "Sharon AI signs a $920M GPU computing contract with a US-based AI company"
+text = "The deal came after Sharon AI Holdings terminated customer agreements affected by tighter US export controls."
+sources = [
+  { name = "DIGITIMES", url = "https://www.digitimes.com/news/a20261231VL230/gpu-capacity-stark.html" },
+]

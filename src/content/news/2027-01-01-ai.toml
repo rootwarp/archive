@@ -1,0 +1,31 @@
+topic = "AI"
+summary = "SpaceXSI opens a beta of Grok 5, River releases the 2.66-trillion-parameter open-weight model River-1-Base, and two Claude users sue Anthropic over Umber Finch."
+note = "River's build and performance figures are its own, and the claims against Anthropic are allegations in a proposed class action."
+
+[[items]]
+title = "SpaceXSI launches a beta of Grok 5, a 1.8-trillion-parameter model"
+text = "Elon Musk's AI company built the looped transformer for coding, engineering and knowledge work. It scored 60 on Artificial Analysis's independent Intelligence Index, 25 points higher than Grok 4.7. Anyone can apply to join the beta through grok.com."
+sources = [
+  { name = "SiliconANGLE", url = "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/" },
+]
+
+[[items]]
+title = "River releases River-1-Base, an open-weight base model with 2.66 trillion parameters"
+text = "It uses 52.8B active parameters per token, has a native 1M-token context and was trained on 15.42 trillion tokens. River says a team of four built it in about 60 days using NVIDIA GB300 GPUs. It claims the model outperforms base and post-trained models built with 2× to 10× more pretraining compute."
+sources = [
+  { name = "River", url = "https://river.ai/river-1-base" },
+]
+
+[[items]]
+title = "Two Claude users file a proposed class action against Anthropic over Umber Finch"
+text = "Ryan Boswell of Texas and James Downey of Michigan seek restitution for affected users and customers in a 56-page complaint filed on Dec 30 in the Northern District of California. Its 11 causes of action are mostly about invasion of privacy, concealment and breach of the implied covenant of good faith. Anthropic, which has removed the module, maintains it was a fraud prevention test that ran across fewer than 10% of all Claude accounts from Dec 15 to 27."
+sources = [
+  { name = "Tom's Hardware", url = "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27" },
+]
+
+[[items]]
+title = "Meta AI chief Alexandr Wang apologizes for calling humans \"so stupid\" in leaked audio"
+text = "The New York Times obtained the audio, which is from a retreat for startup founders last summer. In it, Wang also said AI will be better at building businesses than humans. He initially told the Times his words were taken out of context, then apologized on X."
+sources = [
+  { name = "Tom's Hardware", url = "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio" },
+]

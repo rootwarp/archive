@@ -1,0 +1,45 @@
+topic = "security"
+summary = "France takes its tax website offline after a cyber intrusion, attackers exploit a critical HaloPSA flaw, and Foxit tells Admin Console customers to revoke credentials after a breach."
+note = "The Foxit, Zapier and ZeroTier details come from the companies themselves. Zapier does not yet know how many users are affected, and ZeroTier cannot confirm whether its controller keys were accessed."
+
+[[items]]
+title = "France takes its tax website offline and suspends driver's license applications"
+text = "The tax authority DGFiP said online services are suspended until Jan 5. License applications stopped after an intrusion into France Titres, which issues passports, identity cards and driver's licenses. Prime Minister Sébastien Lecornu said France faces a wave of cyberattacks of unprecedented scale and intensity."
+sources = [
+  { name = "The Record", url = "https://therecord.media/france-cyberattacks-website-offline" },
+]
+
+[[items]]
+title = "Attackers exploit a critical HaloPSA flaw, and US agencies must patch by Jan 3"
+text = "CVE-2026-160777, also called Halo2Shell, lets an unauthenticated attacker run SQL operations as the HaloPSA database login, which can be used to create administrator access. It has a CVSS v4 score of 9.3, and CISA requires US federal agencies to patch by Jan 3. Halo has detected exploitation against some unpatched self-hosted instances."
+sources = [
+  { name = "The Hacker News", url = "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html" },
+]
+
+[[items]]
+title = "Foxit Admin Console breached, exposing some customer integration credentials"
+text = "Attackers exploited a cross-tenant authorization flaw to access certain customer integration settings and credentials. Foxit released an emergency hotfix, but it does not revoke existing credentials. Customers should revoke the client secret on the Microsoft app registration used for Foxit single sign-on and directory synchronization, and any older unused Foxit secrets."
+sources = [
+  { name = "The Hacker News", url = "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html" },
+]
+
+[[items]]
+title = "Zapier says an intruder queried customer records through a team member's account"
+text = "The account was used to access Zapier's Looker analytics tool and query customer records and Zap configuration data between March 30 and July 27, 2026. Zapier did not say how it was compromised. Treat API keys, tokens or passwords entered directly into Zap configurations, rather than stored in Zapier's secure credential storage, as potentially exposed."
+sources = [
+  { name = "The Hacker News", url = "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html" },
+]
+
+[[items]]
+title = "ZeroTier discloses a breach linked to a suspected zero-day in Legacy Central"
+text = "The Dec 18 to 22 breach affected its internal network, databases and limited billing data, and potentially code repositories. Attackers could have accessed ZeroTier-hosted controller keys, which could be used to add unauthorized devices to user networks. ZeroTier has no evidence that the keys were accessed but cannot confirm either way."
+sources = [
+  { name = "The Hacker News", url = "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html" },
+]
+
+[[items]]
+title = "Claude Desktop sent plaintext chat titles to fraud-prevention service Sift"
+text = "AI researcher David Bellamy found that the macOS app also sent chat URLs, timestamped activity, device fingerprints and user account IDs through CNAME cloaking. Another developer found the Sift tracker in the Windows app. Anthropic lists Sift as a subprocessor, but the scope of data shared was previously unknown, and a recent update disabled chat title-sharing."
+sources = [
+  { name = "Tom's Hardware", url = "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers" },
+]
