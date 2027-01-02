@@ -1,0 +1,46 @@
+topic = "chips"
+summary = "US curbs on China's access to chip technology become law, South Korea's chip exports jump 258.5% to a record $74.45B in December, and SK hynix orders €6.53B of ASML tools."
+note = "Samsung's High-NA plan rests on unnamed industry sources, and Loongson's performance claim names no benchmark."
+
+[[items]]
+title = "US curbs on China's access to chip technology become law without Trump's signature"
+text = "He neither signed nor vetoed the bill by the Jan 1 deadline. Companies will have to track chips to prevent smuggling, and limits tighten on US allies' exports of chipmaking equipment to China. Reuters says the law could hurt sales at AMD, Broadcom and ASML, and Beijing has warned of countermeasures."
+sources = [
+  { name = "Reuters via Investing.com", url = "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685" },
+]
+
+[[items]]
+title = "South Korea's chip exports jump 258.5% to a record $74.45B in December"
+text = "They made up more than half of the country's total exports, which rose 103.3% to a record $141.3B. Exports for all of 2026 reached $1.19 trillion, also a record."
+sources = [
+  { name = "Reuters via Free Malaysia Today", url = "https://www.freemalaysiatoday.com/category/business/2027/01/01/south-korea-s-exports-more-than-doubled-in-december-on-ai-boom" },
+  { name = "Korea JoongAng Daily", url = "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874" },
+]
+
+[[items]]
+title = "SK hynix orders €6.53B of DUV lithography tools from ASML"
+text = "Deliveries run through the end of 2028. SK hynix did not disclose the number of tools, but The Elec estimates roughly 80 immersion systems. With a €6.91B EUV deal in March, its disclosed lithography purchases for 2026 reach €13.44B."
+sources = [
+  { name = "TrendForce", url = "https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b/" },
+]
+
+[[items]]
+title = "Samsung aims to be first to mass-produce DRAM with High-NA EUV, in 2028"
+text = "ChosunBiz, citing industry sources, says validation is planned for 2027. The systems cost about $400M each, roughly twice as much as conventional EUV tools. A September report by The Bell said Samsung could start with just one or two layers."
+sources = [
+  { name = "TrendForce", url = "https://www.trendforce.com/news/2026/12/31/news-samsung-reportedly-plans-high-na-euv-validation-in-2027-targets-industry-first-dram-mass-production-in-2028/" },
+]
+
+[[items]]
+title = "DDR5 chip contract price falls 9.8% in December, to $46"
+text = "The price of a 16Gb chip was $51 in November, and PC DRAM prices had been rising for months. TrendForce cut its forecast for first-quarter PC DRAM contract prices to a 0–5% increase, from 3–8%. Finished retail memory modules have not become cheaper yet."
+sources = [
+  { name = "Wccftech", url = "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/" },
+]
+
+[[items]]
+title = "Loongson says its 3B6600 matches Intel and AMD chips made on 7nm and 3nm"
+text = "Chairman Hu Weiwu made the claim about the \"teens-nm\" chip in a 42-second video. He did not name the benchmarks or say which products it was compared with."
+sources = [
+  { name = "Wccftech", url = "https://wccftech.com/loongsons-claim-that-its-3b6600-teens-nm-chip-matches-intel-and-amd-7nm-3nm-chips-comes-without-a-single-named-benchmark-or-rival-product/" },
+]

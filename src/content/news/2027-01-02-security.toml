@@ -1,0 +1,49 @@
+topic = "security"
+summary = "Plaud says an intruder accessed customer recordings and AI summaries, OpenAI's desktop app uploaded local code despite privacy opt-outs, and at least 18 European banks restrict online services."
+note = "The Plaud, OpenAI and Crypto.com details come largely from the companies themselves. Plaud and Crypto.com have not said how many users are affected."
+
+[[items]]
+title = "Plaud says an intruder accessed customer recordings, transcriptions and AI summaries"
+text = "The AI note-taking company found potential unauthorized activity in its AWS cloud storage on Dec 15, and determined on Dec 31 that files from a subset of customer workspaces were affected. It says the access has been remediated and it has no evidence of misuse. Its notice does not yet show users which of their files were affected."
+sources = [
+  { name = "Plaud", url = "https://security.plaud.ai/notice" },
+  { name = "9to5Google", url = "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/" },
+]
+
+[[items]]
+title = "OpenAI's desktop app uploaded local code even when users had opted out"
+text = "When opened in a Git repository, it sent code changes and new project files to an analytics server in plain text. In one test the upload included a .env.local file. OpenAI says the bug was introduced in June, and that it has disabled the feature and now discards the data on its servers."
+sources = [
+  { name = "The Decoder", url = "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" },
+  { name = "GitHub", url = "https://github.com/openai/codex/issues/71902" },
+]
+
+[[items]]
+title = "At least 18 European banks restrict online services within two weeks"
+text = "They are in six countries, and several reported no breach. CSE, which runs IT for 223 banks in Italy, confirmed a Christmas cyberattack that blocked about five million customers from online services. No authority has linked the disruptions across Europe."
+sources = [
+  { name = "The Record", url = "https://therecord.media/european-banks-shut-online-services-amid-ai-fears" },
+]
+
+[[items]]
+title = "CISA adds exploited Trellix HX and VMware vCenter flaws, with a Jan 2 deadline for agencies"
+text = "Three flaws affect the Trellix HX Console, including CVE-2026-13403, which has a CVSS v4 score of 10.0. Trellix confirmed on Dec 5 that it had been exploited. The vCenter flaw, CVE-2026-149566, allows command injection, though Broadcom has not reported exploitation in the wild."
+sources = [
+  { name = "Security Affairs", url = "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html" },
+]
+
+[[items]]
+title = "Crypto.com warns that a ScyllaDB breach may have exposed Exchange transaction data"
+text = "It says only Exchange customers may be affected and that customer funds were never at risk. ScyllaDB says an attacker used a zero-day in its build monitor to reach its managed cloud service, affecting 11 customer organizations it has not named."
+sources = [
+  { name = "TechReport", url = "https://techreport.com/news/software/scylladb-build-monitor-zeroday-control-plane" },
+  { name = "Startup Fortune", url = "https://startupfortune.com/cryptocom-says-a-scylladb-breach-may-have-exposed-customer-transaction-data/" },
+]
+
+[[items]]
+title = "Virginia declares a cyber emergency and activates National Guard members"
+text = "Governor Abigail Spanberger's Dec 31 order follows attacks on two state agencies on Christmas Eve and Christmas Day. It authorizes up to $12M in emergency funding and lasts 45 days. Virginia is the fifth state to declare such an emergency in December."
+sources = [
+  { name = "Governor of Virginia", url = "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html" },
+  { name = "AI.info", url = "https://ai.info/news/virginia-cyber-emergency-national-guard-ai" },
+]

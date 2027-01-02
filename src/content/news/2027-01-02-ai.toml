@@ -1,0 +1,36 @@
+topic = "AI"
+summary = "OpenAI posts a 39-paper series claiming to prove the grand Riemann hypothesis, Arcee releases the 426B open-weight model Neo-Flash-Base, and new state AI laws take effect."
+note = "OpenAI's proofs have not been peer reviewed, and Arcee's training figures are its own."
+
+[[items]]
+title = "OpenAI posts 39 papers that claim to prove the grand Riemann hypothesis"
+text = "The series also claims to prove the generalized Ramanujan conjecture, and was produced by an unnamed internal OpenAI model, AI.info reports. None of it has been peer reviewed, and no published independent check had been found as of Jan 1. OpenAI calls the manuscripts in its repository \"a form of raw research data\" and says some results without Lean formalizations could have issues."
+sources = [
+  { name = "GitHub", url = "https://github.com/openai/math/tree/main/preprints/The-arithmetic-tensor-curve-December-30-2026" },
+  { name = "AI.info", url = "https://ai.info/news/openai-arithmetic-tensor-curve-preprints" },
+  { name = "ArabHardware", url = "https://arabhardware.net/en/news/openai-grand-riemann-claim" },
+]
+
+[[items]]
+title = "Arcee releases Neo-Flash-Base, an open-weight base model with 426B parameters"
+text = "It activates 7.04B parameters per pass and runs through its middle 24 layers three times. Arcee says it trained the model on 18 trillion tokens in about 19 days using 2,016 NVIDIA GB300 GPUs. It is released under OpenMDW-1.1 alongside the 206B Neo-Lite-Base, and post-trained Neo models are planned."
+sources = [
+  { name = "Arcee AI", url = "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base" },
+  { name = "Hugging Face", url = "https://huggingface.co/arcee-ai/Neo-Flash-Base" },
+]
+
+[[items]]
+title = "New AI laws take effect in New York, Illinois and Colorado"
+text = "New York's RAISE Act covers frontier developers with more than $500M in annual revenue, with fines of up to $1M for a first offense and $3M for later ones. Illinois now requires large frontier developers to keep a current disclosure statement on file with the state. Colorado's SB 26-189 replaces its 2024 AI law and drops mandatory risk-management programs and annual impact assessments."
+sources = [
+  { name = "Newsweek", url = "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352" },
+  { name = "State of Illinois", url = "https://iemaohs.illinois.gov/hs/ai-safety-measures-act.html" },
+  { name = "AI.info", url = "https://ai.info/news/state-ai-rules-colorado-new-york-california-2027" },
+]
+
+[[items]]
+title = "Google doubles Gemini 3.8 Flash API prices"
+text = "From Jan 1, input costs $1.50 per 1M tokens, up from $0.75, and output costs $7.50, up from $3.75. Context caching and the Batch, Flex and Priority tiers double as well."
+sources = [
+  { name = "Google AI Studio", url = "https://aistudio.google.com/docs/pricing" },
+]

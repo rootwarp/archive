@@ -1,0 +1,46 @@
+topic = "blockchain"
+summary = "Cross-chain protocol Relay halts services after a suspected $10.9M exploit, Bitcoin wallet service Alby shuts down its systems after a breach, and US spot Bitcoin ETFs post their first annual net outflow."
+note = "The Relay loss is ZachXBT's estimate, neither Relay nor Alby has explained how the attackers got in, and TON's dates are targets."
+
+[[items]]
+title = "Relay halts services after a suspected $10.9M exploit"
+text = "Blockchain investigator ZachXBT said the cross-chain protocol may have lost that amount across EVM-compatible chains. Relay said no user funds are at risk and that users don't need to revoke approvals. Its status page now says service is restored on most chains."
+sources = [
+  { name = "Cointelegraph", url = "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit" },
+  { name = "Relay status", url = "https://status.relay.link/" },
+]
+
+[[items]]
+title = "Alby shuts down its systems after attackers breach the Bitcoin wallet service"
+text = "The company said on Jan 2 that hosted Alby Hub instances are affected. It did not say how the attackers got in or how many customers are affected. Some people running self-hosted Alby Hub also reported losses, but Alby has not said whether the same incident caused them."
+sources = [
+  { name = "crypto.news", url = "https://crypto.news/alby-bitcoin-lightning-wallet-security-breach/" },
+]
+
+[[items]]
+title = "US spot Bitcoin ETFs post their first annual net outflow, at $7.29B"
+text = "Investors pulled $6.2B in November alone, a monthly record, and another $1.54B in December. Grayscale's GBTC lost the most in 2026 at $3.29B, followed by IBIT at $2.39B and FBTC at $2.05B. Bitcoin fell more than 43% over the year and closed it at $49,320."
+sources = [
+  { name = "Cointelegraph", url = "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales" },
+]
+
+[[items]]
+title = "Crypto hack losses fell 25% in December to $206.1M, PeckShield says"
+text = "The security firm counted 86 major incidents, compared with $274.9M lost in November. Coinbase's Christmas Day exploit was the largest at about $80M by its count, though Coinbase puts the loss at about $87.5M."
+sources = [
+  { name = "Cointelegraph", url = "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says" },
+]
+
+[[items]]
+title = "TON targets March 31 for its post-quantum upgrade on mainnet"
+text = "TON Core's 2027 roadmap sets Feb 28 for the testnet, and validators would vote on the mainnet upgrade from March 15. Existing wallets will keep working, and users can choose when to move."
+sources = [
+  { name = "crypto.news", url = "https://crypto.news/ton-post-quantum-upgrade-march-31/" },
+]
+
+[[items]]
+title = "South Korea's Digital Asset Basic Act stalls over exchange ownership and stablecoins"
+text = "No formal review has followed a Dec 3 public hearing. The disputes are over a 20% cap on major shareholders of exchanges, and a rule that banks together hold more than 50% of any consortium issuing stablecoins. Tiger Research analyst Stella Yeom does not expect the law to be working in practice in 2027."
+sources = [
+  { name = "The Block", url = "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105" },
+]
